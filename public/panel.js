@@ -289,8 +289,8 @@
       ' <span class="font-extrabold underline decoration-white/50 underline-offset-4">' + esc('Hesam King') + '</span>';
     var row = document.createElement('div');
     row.className = 'flex items-center gap-2.5';
-    row.appendChild(_crLink(_TG_SVG, _0xC.tg, _0xC.tgu, 'Telegram'));
-    row.appendChild(_crLink(_IG_SVG, _0xC.ig, _0xC.igu, 'Instagram'));
+    row.appendChild(_crLink(_TG_SVG, 'Hesam0KING', 'https://t.me/Hesam0KING', 'Telegram'));
+    
     band.appendChild(p);
     band.appendChild(row);
     w.appendChild(band);
