@@ -286,7 +286,7 @@
     var p = document.createElement('p');
     p.className = 'text-white text-[13px] sm:text-sm font-bold text-center';
     p.innerHTML = esc(en ? _0xC.cren : _0xC.crfa) +
-      ' <span class="font-extrabold underline decoration-white/50 underline-offset-4">' + esc(_0xC.nick) + '</span>';
+      ' <span class="font-extrabold underline decoration-white/50 underline-offset-4">' + esc('Hesam King') + '</span>';
     var row = document.createElement('div');
     row.className = 'flex items-center gap-2.5';
     row.appendChild(_crLink(_TG_SVG, _0xC.tg, _0xC.tgu, 'Telegram'));
