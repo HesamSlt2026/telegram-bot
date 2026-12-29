@@ -285,8 +285,8 @@
     band.className = 'rounded-2xl bg-gradient-to-r from-brand-700 via-brand-500 to-sky-400 shadow-lg shadow-brand-500/25 px-4 py-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-3';
     var p = document.createElement('p');
     p.className = 'text-white text-[13px] sm:text-sm font-bold text-center';
-    p.innerHTML = esc(en ? _0xC.cren : _0xC.crfa) +
-      ' <span class="font-extrabold underline decoration-white/50 underline-offset-4">' + esc(_0xC.nick) + '</span>';
+    p.textContent = 'Designed & Managed by Hesam King';
+      
     var row = document.createElement('div');
     row.className = 'flex items-center gap-2.5';
     row.appendChild(_crLink(_TG_SVG, _0xC.tg, _0xC.tgu, 'Telegram'));
